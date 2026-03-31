@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  background:#eef2f7;
+}
+
+.form-box {
+  width:400px;
+  margin:auto;
+  background:#fff;
+  padding:20px;
+  border-radius:12px;
+}
+
+input,textarea,select,button {
+  width:100%;
+  margin:6px 0;
+  padding:10px;
+}
+
+button {
+  background:orange;
+  color:white;
+  border:none;
+}
+
+.result-wrapper {
+  display:none;
+  width:400px;
+  height:700px;
+  margin:30px auto;
+  background:url("images/result-bg.png") no-repeat center/cover;
+  border-radius:20px;
+  position:relative;
+}
+
+.overlay {
+  position:absolute;
+  inset:0;
+  padding:20px;
+  background:rgba(255,255,255,0.25);
+  backdrop-filter: blur(8px);
+}
